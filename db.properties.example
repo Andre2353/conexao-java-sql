@@ -1,0 +1,6 @@
+# Copie este arquivo para db.properties e preencha com suas credenciais locais.
+# O arquivo db.properties está listado no .gitignore e não deve ser versionado.
+
+db.url=jdbc:mysql://localhost:3306/adocao
+db.user=root
+db.password=sua_senha_aqui

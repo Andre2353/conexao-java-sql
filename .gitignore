@@ -1,0 +1,28 @@
+# Java compiled files
+*.class
+*.jar
+*.war
+*.ear
+out/
+bin/
+build/
+target/
+
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+
+# Local environment & credentials
+db.properties
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
